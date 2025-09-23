@@ -10,6 +10,9 @@
     "node": "18.x"
   },
   "dependencies": {
-    "express": "^5.1.0",
-  }
+    "express": "^5.1.0"
+  },
+  "description": "DevChat AI chatbot for software development",
+  "author": "",
+  "license": "ISC"
 }
